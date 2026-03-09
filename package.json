@@ -1,0 +1,29 @@
+{
+  "name": "skool-course-analyzer",
+  "version": "1.0.0",
+  "description": "Intelligent course content analyzer for Skool with Claude integration",
+  "main": "cli.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "cli": "node cli.js",
+    "sync": "node cli.js --sync",
+    "search": "node cli.js --search",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["skool", "course", "analyzer", "claude"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "anthropic": "^0.28.0",
+    "axios": "^1.6.5",
+    "better-sqlite3": "^9.2.2",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "google-auth-library": "^9.4.1",
+    "google-drive-api": "^1.1.7",
+    "playwright": "^1.40.1",
+    "prompt-sync": "^4.2.0"
+  }
+}
